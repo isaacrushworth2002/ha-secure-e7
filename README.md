@@ -23,8 +23,8 @@ Handy if you're on Economy 7 or a flexible tariff and want to heat water in the 
 
 With HACS:
 
-1. In HACS, open the menu, choose **Custom repositories**, add `https://github.com/isaacrushworth2002/ha-secure-e7` and pick type *Integration*.
-2. Install **Secure / Horstmann E7+ Immersion** and restart Home Assistant.
+1. In HACS, search for **Secure / Horstmann E7+ Immersion**.
+2. Download it and restart Home Assistant.
 
 Or copy `custom_components/secure_e7` into your `config/custom_components/` folder and restart.
 
